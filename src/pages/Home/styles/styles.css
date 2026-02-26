@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+.trasactionStatistics{
+    @apply flex items-center justify-between gap-3 w-full h-full flex-wrap
+    
+}
+
+.statisticsBoard{
+    @apply flex flex-col gap-3 min-w-[250px] w-full max-w-[300px] min-h-[88px] lg:max-h-[150px] p-5 rounded-[12px] shadow-2xl transition-all hover:scale-90 duration-500 ease-in-out
+}
+
+.boardBoxTitle{
+    @apply flex justify-between
+}
+
+.boxTitle{
+    @apply text-sm text-gray-500 font-semibold
+}
+
+.boxAmount{
+    @apply text-3xl font-bold
+}
+
+.boxLiquidity{
+    @apply text-sm
+
+}
