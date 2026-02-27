@@ -22,7 +22,6 @@ const RecentTransactions: React.FC<RecentTransactionsProps> = ({
   // console.log("recenTransaction",data);
 
   const onPageChange = (page: number) => {
-    // Actualizamos la URL
     setSearchParams({ page: page.toString() });
   };
 

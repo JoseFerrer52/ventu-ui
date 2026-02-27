@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+/* En Proceso - Azul */
+  --color-process-background: #E7F0FE;
+  --color-process-text: #1D4ED8; 
+
+  /* Incobrable (Anulada) - Gris suave */
+  --color-null-background: #F3F4F6;
+  --color-null-text: #4B5563;
+
+  /* En Espera - Amarillo/Ocre */
+  --color-wait-background: #FEF9C3;
+  --color-wait-text: #854D0E;
+
+  /* Finalizada - Verde */
+  --color-finished-background: #DCFCE7;
+  --color-finished-text: #15803D;
+
+  /* Estado por Defecto / Error - Gris oscuro */
+  --color-default-background: #E5E7EB;
+  --color-default-text: #374151;
+
+  --color-sale-paid-text: #99a1af;
+  --color-sale-no-paid-text: #4a5565;
+}
+
+text {
+--color-process-background: #eff6ff;
+    color: #94a3b8;
+}

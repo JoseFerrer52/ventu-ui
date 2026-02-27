@@ -7,7 +7,7 @@ type FullTransactionDetailsReturn = FullTransactionDetails | null;
 
 interface useTransactionDetailsProps {
   idAsNumber: number | null;
-  initialData?: any;
+  initialData?: CombinedTransaction;
 }
 
 export const useTransactionDetails = ({

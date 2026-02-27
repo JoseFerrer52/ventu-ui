@@ -1,6 +1,6 @@
 import React from "react";
 import { useParams, useNavigate, useLocation } from "react-router-dom";
-import { CombinedTransaction, FullTransactionDetails } from "../models/models";
+import { CombinedTransaction } from "../models/models";
 import { useTransactionDetails } from "../hooks/useTransationDetails";
 import DetailsPageSale from "./DetailsPageSale";
 import DetailsPageExpenses from "./DetailsPageExpenses";

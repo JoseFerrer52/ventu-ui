@@ -51,7 +51,7 @@ const TransactionRow: React.FC<TransactionRowProps> = ({
       >
         <div className="flex items-center gap-3">
           <div
-            className={`flex justify-center items-center rounded-full w-8 h-8 text-center ${arrowBg}`}
+            className={`flex justify-center items-center rounded-lg w-8 h-8 text-center ${arrowBg}`}
           >
             <span className={`font-bold text-xl ${amountClass}`}>
               {arrowIcon}

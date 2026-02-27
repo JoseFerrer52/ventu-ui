@@ -3,11 +3,12 @@ import HttpHandler from "../../../helpers/httpHandler";
 import { SaleReceivableModel } from "../models/models";
 
 export const useSaleReceivable = () => {
-  const [saleReceivable, setSaleReceivable] = useState<SaleReceivableModel>(null);
+  const [saleReceivable, setSaleReceivable] =
+    useState<SaleReceivableModel>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const fetchTransactions = useCallback( async () => {
+  const fetchTransactions = useCallback(async () => {
     setLoading(true);
     setError(null);
 
@@ -17,24 +18,22 @@ export const useSaleReceivable = () => {
       method: "POST" as const,
       headers: {
         "Content-Type": "application/json",
-        
       },
       body: {
         userId: localStorage.getItem("user_id"),
         userBusinessId: localStorage.getItem("business_id"),
       },
-      credentials: 'include' as const 
-      
+      credentials: "include" as const,
     };
 
     try {
       const response = await HttpHandler.post(endponid, options);
-      
+
       if (response.error) {
         throw new Error(
           typeof response.error === "string"
             ? response.error
-            : "Error al cargar las transacciones"
+            : "Error al cargar las transacciones",
         );
       }
       setSaleReceivable(response.data.object || []);
@@ -43,9 +42,7 @@ export const useSaleReceivable = () => {
     } finally {
       setLoading(false);
     }
-  },[]);
-
-  
+  }, []);
 
   useEffect(() => {
     fetchTransactions();
